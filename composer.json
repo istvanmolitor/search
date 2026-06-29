@@ -1,0 +1,26 @@
+{
+    "name": "istvanmolitor/search",
+    "description": "Search package.",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Molitor István",
+            "email": "istvanmolitor@gmail.com"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "Molitor\\Search\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Molitor\\Search\\Providers\\SearchServiceProvider"
+            ]
+        }
+    }
+}
